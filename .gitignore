@@ -1,0 +1,17 @@
+# Muhit o'zgaruvchilari (maxfiy tokenlar)
+.env
+
+# Virtual muhit va Python keshlari
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Ma'lumotlar bazasi va loglar
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Vaqtinchalik arxivlar
+deploy.zip
